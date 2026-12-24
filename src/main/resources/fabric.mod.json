@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "shortsmod",
+  "version": "1.0.0",
+  "name": "Shorts While Playing",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.shorts.ShortsMod"] },
+  "depends": { "minecraft": "26.2", "fabric-api": "*", "rinku": "*" }
+}
